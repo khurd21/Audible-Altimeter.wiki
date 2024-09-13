@@ -1,0 +1,156 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="842" height="557" viewBox="-0.5 -0.5 842 557" content="&lt;mxfile&gt;&lt;diagram id=&quot;8neXGlmZd7vfopOo7YWa&quot; name=&quot;General Library&quot;&gt;7Vnrj9o4EP9rkNgPnPIglPtIgG0rFd2p29PufUKGmOBbx845Do/7628cO4lDgH20bFmpi7TE47FnPPPLPEzHHye7jwKl6xmPMO14TrTr+JOO57n+Bx++FGVvKO7wg6bEgkSGVhPuyH/YEB1DzUmEswaj5JxKkjaJS84YXsoGDQnBt022FadNqSmKcYtwt0S0Tb0nkVxr6jBwavonTOJ1Kdl1zMwCLR9jwXNm5HU8f1X86ekElXsZ/myNIr61hPrTjj8WnEv9lOzGmCrjlmbT625PzFZ6C8zkcxZ4D3/ckzTw/Nn9t+mu/9ct537P7LJBNDf2GOURWYBxPGcETkiwxAKeP2KGBVLbfSELgcTenEnuSztmW5JQxGAUFkbBSqwLoxVncswpFwWf747UB+iZFPwRWzO/O+qjVhBKLfptMAoDRY8Fighu7GYs7odta5RHw0Li3aHZAc+Yw+HUQRwz2xv2jatKLAd6uLVw4RuWtYWJoG8YkcFiXO1difsK2EUsLgx7Up7Tklehx5bn+U1xiIKTGJI4VIbPbBTAg3XUmlRg4wU48Vo46XgDCvqEaQMGg39zhecwQSImrOOPYNZJd/C/8JGj6T3JUz3Xt+bATbKHKInNuiW4UoGv3BOeYvNdSF6UhAqoEyRROQvHXByuAFp6SFsreGdlWCpluafFvurAFK+kdeLDvXuKc55hlilgjwoJkXrwR1uMHuepVHZACVgtLJT4HM7+hBfmTq8op5487KV1n0fKAwWvVu3AI2+oUIJRlgucFPFA8c5qwt0+kzi5elR0vNAOw8qW3QoXkE4Ejl6IDEe76eatXaJPEmM5h1hFZB7h7o3O6ZlZRsBNP00pAEMK6U0CPK5Grwz0sjA8zwrMdvXXCUTfaPqGQyx/c6VNUBbng+5B1aCyM4FibKTD/qRIDKFJAhMtM+TAtaJF7aRKA1NTmFLS9cz4FiWEqkz6CdMNVruq91gm1NQhl6pK2pXH2Urr2eXIQXEwaBcHoFu7OHBLxmPFSKMseGkN4Le8hyMopc2QC7nmMWeITmtquMzFprJ50wP1gi9ceb0g/oOl3BvPolzypgvxjsgHeHbM89/q+bfAjCY7a2qyLwcMzv5QbqAG1io1rJcVo3LdswHiDr2psqKZKZsI78XQyHgulvgMX9+0R/BC4nP7mWJNeecs0ASmSJJNsxH64bDpX2HpSCyClTuboynLE5UVCGetCut4vUWejoZVTXquHHk/hesMIEKW7eN+VgmVqIbxVxL4niQQeIctYjsNuMfSwPBSWSD46VnA8vvwOgP14F0G6sEVBuoqEn7NGSsY31+M1P0oKts4q0c+dXHxhm2yUuCZVw7fCtaruWu45D3JVeBG94Ea+N1jfjp5BXDUU+OKwBZZaumepYgdVb++4e4tdRjVHTGRKrMXGxyofNQzr7ipsC8otHpPv+uXc4HIWffJ1vpXTfPKxtYP2tfs/cGxzvbcNfuJzAfD+hcWfRle/47lT/8H&lt;/diagram&gt;&lt;/mxfile&gt;" style="background-color: rgb(255, 255, 255);">
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="100%" id="mx-gradient-f5ab50-1-ffffff-1-s-0">
+            <stop offset="0%" style="stop-color: rgb(245, 171, 80); stop-opacity: 1;"/>
+            <stop offset="100%" style="stop-color: rgb(255, 255, 255); stop-opacity: 1;"/>
+        </linearGradient>
+        <filter id="dropShadow">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="1.7" result="blur"/>
+            <feOffset in="blur" dx="3" dy="3" result="offsetBlur"/>
+            <feFlood flood-color="#3D4574" flood-opacity="0.4" result="offsetColor"/>
+            <feComposite in="offsetColor" in2="offsetBlur" operator="in" result="offsetBlur"/>
+            <feBlend in="SourceGraphic" in2="offsetBlur"/>
+        </filter>
+    </defs>
+    <g filter="url(#dropShadow)">
+        <path d="M 830 23 L 830 10.35 Q 830 0 819.65 0 L 10.35 0 Q 0 0 0 10.35 L 0 23" fill="url(#mx-gradient-f5ab50-1-ffffff-1-s-0)" stroke="#909090" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 0 23 L 0 534.65 Q 0 545 10.35 545 L 819.65 545 Q 830 545 830 534.65 L 830 23" fill="none" stroke="#909090" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 0 23 L 830 23" fill="none" stroke="#909090" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="#1A1A1A" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="414.5" y="16">
+                Audible Altimeter General Library
+            </text>
+        </g>
+        <rect x="40" y="60" width="390" height="160" rx="24" ry="24" fill="#f5ab50" stroke="#909090" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 392px; height: 160px; padding-top: 60px; margin-left: 40px;">
+                        <div data-drawio-colors="color: #1A1A1A; " style="box-sizing: border-box; font-size: 0px; text-align: left; width: 390px; height: 160px; overflow: hidden;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(26, 26, 26); line-height: 1.2; pointer-events: none; width: 100%; height: 100%; white-space: nowrap;">
+                                <p style="margin: 0px ; margin-top: 4px ; text-align: center">
+                                    <b>
+                                        AltimeterData
+                                    </b>
+                                </p>
+                                <hr size="1"/>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    - m_sensor: std::weak_ptr&lt;IBMP390Sensor&gt;
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    - m_sensor_data: SensorData
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    - m_measurement: MeasurementSystem
+                                </p>
+                                <hr size="1"/>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    + AltimeterData(std::shared_ptr&lt;IBMP390Sensor&gt; sensor)
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    + get_altitude() const: int
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    + get_temperature() const: int
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    + set_measurement_system(system: MeasurementSystem): void
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    <br/>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="40" y="72" fill="#1A1A1A" font-family="Helvetica" font-size="12px">
+                    AltimeterData...
+                </text>
+            </switch>
+        </g>
+        <path d="M 520 140 Q 520 140 438.24 140" fill="none" stroke="#182e3e" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 432.24 140 L 440.24 136 L 438.24 140 L 440.24 144 Z" fill="#182e3e" stroke="#182e3e" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="520" y="100" width="190" height="80" rx="12" ry="12" fill="#f5ab50" stroke="#909090" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 192px; height: 80px; padding-top: 100px; margin-left: 520px;">
+                        <div data-drawio-colors="color: #1A1A1A; " style="box-sizing: border-box; font-size: 0px; text-align: left; width: 190px; height: 80px; overflow: hidden;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(26, 26, 26); line-height: 1.2; pointer-events: none; width: 100%; height: 100%; white-space: nowrap;">
+                                <p style="margin: 0px ; margin-top: 4px ; text-align: center">
+                                    <i>
+                                        &lt;&lt;Enumeration&gt;&gt;
+                                    </i>
+                                    <br/>
+                                    <b>
+                                        MeasurementSystem
+                                    </b>
+                                </p>
+                                <hr size="1"/>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    Metric
+                                    <br/>
+                                    Imperial
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="520" y="112" fill="#1A1A1A" font-family="Helvetica" font-size="12px">
+                    &lt;&lt;Enumeration&gt;&gt;...
+                </text>
+            </switch>
+        </g>
+        <path d="M 270 355 Q 270 287.5 252.5 287.5 Q 235 287.5 235 228.24" fill="none" stroke="#182e3e" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 235 222.24 L 239 230.24 L 235 228.24 L 231 230.24 Z" fill="#182e3e" stroke="#182e3e" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="40" y="355" width="460" height="145" rx="21.75" ry="21.75" fill="#f5ab50" stroke="#909090" pointer-events="none"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 462px; height: 145px; padding-top: 355px; margin-left: 40px;">
+                        <div data-drawio-colors="color: #1A1A1A; " style="box-sizing: border-box; font-size: 0px; text-align: left; width: 460px; height: 145px; overflow: hidden;">
+                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(26, 26, 26); line-height: 1.2; pointer-events: none; width: 100%; height: 100%; white-space: nowrap;">
+                                <p style="margin: 0px ; margin-top: 4px ; text-align: center">
+                                    <b>
+                                        Runner
+                                    </b>
+                                </p>
+                                <hr size="1"/>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    - m_altimeter_data: AltimeterData
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    - m_timer: std::weak_ptr&lt;ITimer&gt;
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    - m_sensor: std::weak_ptr&lt;IBMP390Sensor&gt;
+                                </p>
+                                <hr size="1"/>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    + Runner(timer: std::shared_ptr&lt;ITimer&gt;,
+                                    <span style="background-color: initial;">
+                                        sensor: std::shared_ptr&lt;IBMP390Sensor&gt;)
+                                    </span>
+                                </p>
+                                <p style="margin: 0px ; margin-left: 4px">
+                                    + run(): void
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="40" y="367" fill="#1A1A1A" font-family="Helvetica" font-size="12px">
+                    Runner...
+                </text>
+            </switch>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.diagrams.net/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
