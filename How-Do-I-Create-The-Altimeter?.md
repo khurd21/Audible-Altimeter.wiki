@@ -1,4 +1,6 @@
-# Parts Used and Documentations
+# How Do I Create the Altimeter?
+
+## Parts Used
 
 Below are external resources and links to the parts used to create the audible
 altimeter.
@@ -118,3 +120,7 @@ altimeter.
         <td/>
     </tr>
 </table>
+
+## How to Assemble
+
+TBD
